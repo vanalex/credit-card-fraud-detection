@@ -1,0 +1,6 @@
+{
+  "roc_auc": 0.9720834996210077,
+  "pr_auc": 0.7189705771419241,
+  "threshold": 0.7491684265841478,
+  "notes": "LogReg(class_weight=balanced) + StandardScaler"
+}
