@@ -10,10 +10,8 @@ from sklearn.metrics import (
     roc_auc_score, average_precision_score, precision_recall_curve
 )
 
-# Define paths relative to this script's location
-BASE_DIR = pathlib.Path(__file__).resolve().parent.parent
-DATA = BASE_DIR / "data" / "creditcard.csv"
-MODELS = BASE_DIR / "models"
+DATA = pathlib.Path("../data/creditcard.csv")
+MODELS = pathlib.Path(__file__).parent.parent / "models"
 MODELS.mkdir(parents=True, exist_ok=True)
 
 def load_data():
